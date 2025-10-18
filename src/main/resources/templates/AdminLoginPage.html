@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login | WAY 2 CAR</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #1e90ff, #00bcd4);
+    }
+
+    .login-container {
+        background: white;
+        padding: 40px 50px;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        width: 350px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 25px;
+        color: #1e90ff;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    label {
+        text-align: left;
+        font-weight: 600;
+        color: #333;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+        border-color: #1e90ff;
+        outline: none;
+    }
+
+    input[type="submit"] {
+        background: #1e90ff;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background: #0077cc;
+    }
+
+    .links {
+        margin-top: 15px;
+    }
+
+    .links a {
+        color: #1e90ff;
+        text-decoration: none;
+        font-size: 14px;
+        margin: 0 5px;
+    }
+
+    .links a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>WAY 2 CAR</h1>
+        <form action="/admin/adminloginpage" method="post">
+            <label for="adminEmail">Admin Email</label>
+            <input type="email" id="adminEmail" name="adminEmail" placeholder="Enter Admin Email" required>
+            
+            <label for="adminPassword">Admin Password</label>
+            <input type="password" id="adminPassword" name="adminPassword" placeholder="Enter Password" required>
+            
+            <input type="submit" value="Log In">
+        </form>
+
+        <div class="links">
+            <a href="/admin/createaccount">Create Admin Account</a> |
+            <a href="/admin/forgotpassword">Forgot Password?</a>
+        </div>
+    </div>
+</body>
+</html>
